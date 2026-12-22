@@ -1,0 +1,974 @@
+{
+  "top_speakers": [
+    {
+      "name": "唐伯虎",
+      "lines": 745
+    },
+    {
+      "name": "华太师",
+      "lines": 60
+    },
+    {
+      "name": "祝枝山",
+      "lines": 36
+    },
+    {
+      "name": "张梦晋",
+      "lines": 29
+    },
+    {
+      "name": "陆昭容",
+      "lines": 28
+    },
+    {
+      "name": "李传红",
+      "lines": 28
+    },
+    {
+      "name": "马凤鸣",
+      "lines": 27
+    },
+    {
+      "name": "云中仙",
+      "lines": 20
+    },
+    {
+      "name": "梦中人",
+      "lines": 20
+    },
+    {
+      "name": "赌神胜三元",
+      "lines": 20
+    },
+    {
+      "name": "谢员外",
+      "lines": 19
+    },
+    {
+      "name": "老鸨",
+      "lines": 18
+    },
+    {
+      "name": "秋香",
+      "lines": 18
+    },
+    {
+      "name": "罗秀英",
+      "lines": 17
+    },
+    {
+      "name": "乐神太谱真",
+      "lines": 17
+    },
+    {
+      "name": "丹痴杜少白",
+      "lines": 17
+    },
+    {
+      "name": "李老爹",
+      "lines": 17
+    },
+    {
+      "name": "醉鬼",
+      "lines": 16
+    },
+    {
+      "name": "李延璧",
+      "lines": 16
+    },
+    {
+      "name": "九性尼姑",
+      "lines": 15
+    },
+    {
+      "name": "守卫",
+      "lines": 14
+    },
+    {
+      "name": "老夫人",
+      "lines": 14
+    },
+    {
+      "name": "罗母",
+      "lines": 14
+    },
+    {
+      "name": "九空尼姑",
+      "lines": 14
+    }
+  ],
+  "items": [
+    {
+      "name": "解情酒",
+      "category": "奇酒",
+      "desc": "唐伯虎秘酿奇酒，能解情蛊与相思之苦，亦是贯穿原版剧情的关键佳酿。",
+      "mentions": 3,
+      "sample_quote": "经我多处访察，必须赶快酿出「解情酒」！",
+      "sample_id": 884
+    },
+    {
+      "name": "女儿红",
+      "category": "佳酿",
+      "desc": "江南绍兴陈年花雕，醇厚绵长，馈赠佳人或助兴对诗皆宜。",
+      "mentions": 0,
+      "sample_quote": "（原版姑苏市井与酒坊常规道具）",
+      "sample_id": 0
+    },
+    {
+      "name": "状元红",
+      "category": "佳酿",
+      "desc": "姑苏名酒，文人雅集必备，饮之文思泉涌。",
+      "mentions": 0,
+      "sample_quote": "（原版姑苏市井与酒坊常规道具）",
+      "sample_id": 0
+    },
+    {
+      "name": "竹叶青",
+      "category": "佳酿",
+      "desc": "色如翠竹、清冽回甘，竹林品茗论剑之良伴。",
+      "mentions": 0,
+      "sample_quote": "（原版姑苏市井与酒坊常规道具）",
+      "sample_id": 0
+    },
+    {
+      "name": "桂花酿",
+      "category": "佳酿",
+      "desc": "秋日金桂入坛慢酿，芬芳馥郁，深得闺阁佳人喜爱。",
+      "mentions": 0,
+      "sample_quote": "（原版姑苏市井与酒坊常规道具）",
+      "sample_id": 0
+    },
+    {
+      "name": "烧刀子",
+      "category": "烈酒",
+      "desc": "江湖豪客最爱的辛辣烈酒，可助武斗提气破阵。",
+      "mentions": 0,
+      "sample_quote": "（原版姑苏市井与酒坊常规道具）",
+      "sample_id": 0
+    },
+    {
+      "name": "玉佩",
+      "category": "信物",
+      "desc": "温润羊脂白玉佩，姑苏名门定情与通行信物。",
+      "mentions": 0,
+      "sample_quote": "（原版姑苏市井与酒坊常规道具）",
+      "sample_id": 0
+    },
+    {
+      "name": "摺扇",
+      "category": "文宝",
+      "desc": "姑苏泥金折扇，唐伯虎随身之物，题诗作画、文斗点睛。",
+      "mentions": 0,
+      "sample_quote": "（原版姑苏市井与酒坊常规道具）",
+      "sample_id": 0
+    },
+    {
+      "name": "画卷",
+      "category": "文宝",
+      "desc": "江南山水仕女真迹，文人雅士争相珍藏。",
+      "mentions": 0,
+      "sample_quote": "（原版姑苏市井与酒坊常规道具）",
+      "sample_id": 0
+    },
+    {
+      "name": "金创药",
+      "category": "丹药",
+      "desc": "行走江湖必备疗伤圣药，武斗受损时可速复元气。",
+      "mentions": 0,
+      "sample_quote": "（原版姑苏市井与酒坊常规道具）",
+      "sample_id": 0
+    },
+    {
+      "name": "银两",
+      "category": "财货",
+      "desc": "明代姑苏市井通用纹银，购置酒曲、笔墨与礼品之用。",
+      "mentions": 3,
+      "sample_quote": "真是感激您，这点银两您收下。",
+      "sample_id": 175
+    },
+    {
+      "name": "秘笈",
+      "category": "武学",
+      "desc": "江湖失传心法与剑谱，研读可大增武艺修为。",
+      "mentions": 2,
+      "sample_quote": "看来又是一个想夺秘笈的傢伙。",
+      "sample_id": 1184
+    }
+  ],
+  "scene_bindings": {
+    "0": {
+      "act_idx": 0,
+      "act_title": "唐府雅院",
+      "npc_names": [
+        "唐老夫人",
+        "祝枝山"
+      ]
+    },
+    "1": {
+      "act_idx": 1,
+      "act_title": "醉仙楼",
+      "npc_names": []
+    },
+    "2": {
+      "act_idx": 2,
+      "act_title": "待醒楼",
+      "npc_names": []
+    },
+    "3": {
+      "act_idx": 3,
+      "act_title": "醉仙楼",
+      "npc_names": []
+    },
+    "4": {
+      "act_idx": 4,
+      "act_title": "唐府大厅",
+      "npc_names": [
+        "张梦晋",
+        "祝枝山",
+        "书童"
+      ]
+    },
+    "5": {
+      "act_idx": 5,
+      "act_title": "张梦晋府",
+      "npc_names": []
+    },
+    "6": {
+      "act_idx": 6,
+      "act_title": "唐府雅院",
+      "npc_names": [
+        "唐庆"
+      ]
+    },
+    "7": {
+      "act_idx": 7,
+      "act_title": "陆翰林府前",
+      "npc_names": [
+        "守卫"
+      ]
+    },
+    "8": {
+      "act_idx": 8,
+      "act_title": "陆翰林府前",
+      "npc_names": [
+        "守卫",
+        "祝枝山"
+      ]
+    },
+    "9": {
+      "act_idx": 9,
+      "act_title": "醉歌楼",
+      "npc_names": [
+        "花影枝"
+      ]
+    },
+    "10": {
+      "act_idx": 10,
+      "act_title": "陆翰林府前",
+      "npc_names": [
+        "守卫"
+      ]
+    },
+    "11": {
+      "act_idx": 12,
+      "act_title": "陆昭容闺房",
+      "npc_names": [
+        "陆昭容"
+      ]
+    },
+    "12": {
+      "act_idx": 13,
+      "act_title": "名门大厅",
+      "npc_names": [
+        "老夫人",
+        "陆昭容"
+      ]
+    },
+    "13": {
+      "act_idx": 14,
+      "act_title": "秋月闺房",
+      "npc_names": []
+    },
+    "14": {
+      "act_idx": 15,
+      "act_title": "陆昭容闺房",
+      "npc_names": [
+        "陆昭容",
+        "绣娘",
+        "唐老夫人",
+        "祝枝山",
+        "秋香",
+        "张梦晋",
+        "酒家小二",
+        "姑苏雅客",
+        "书童"
+      ]
+    },
+    "15": {
+      "act_idx": 16,
+      "act_title": "陆家门口",
+      "npc_names": [
+        "家丁"
+      ]
+    },
+    "16": {
+      "act_idx": 17,
+      "act_title": "唐府大厅",
+      "npc_names": [
+        "唐老夫人"
+      ]
+    },
+    "17": {
+      "act_idx": 18,
+      "act_title": "神道馆",
+      "npc_names": [
+        "余胜仙"
+      ]
+    },
+    "18": {
+      "act_idx": 19,
+      "act_title": "祝枝山家",
+      "npc_names": [
+        "祝枝山"
+      ]
+    },
+    "19": {
+      "act_idx": 20,
+      "act_title": "丐帮",
+      "npc_names": [
+        "乞丐"
+      ]
+    },
+    "20": {
+      "act_idx": 21,
+      "act_title": "黑店",
+      "npc_names": [
+        "酒乞儿"
+      ]
+    },
+    "21": {
+      "act_idx": 23,
+      "act_title": "丐帮内堂",
+      "npc_names": [
+        "帮主"
+      ]
+    },
+    "22": {
+      "act_idx": 24,
+      "act_title": "试场",
+      "npc_names": [
+        "主考官"
+      ]
+    },
+    "23": {
+      "act_idx": 25,
+      "act_title": "罗秀英家大厅",
+      "npc_names": [
+        "罗母",
+        "唐老夫人"
+      ]
+    },
+    "24": {
+      "act_idx": 26,
+      "act_title": "罗府厢房",
+      "npc_names": []
+    },
+    "25": {
+      "act_idx": 27,
+      "act_title": "半天崖前",
+      "npc_names": [
+        "祝枝山"
+      ]
+    },
+    "26": {
+      "act_idx": 28,
+      "act_title": "半天崖前",
+      "npc_names": [
+        "秋香",
+        "张梦晋",
+        "酒家小二",
+        "姑苏雅客",
+        "书童",
+        "绣娘"
+      ]
+    },
+    "27": {
+      "act_idx": 29,
+      "act_title": "半天崖内",
+      "npc_names": [
+        "鬼见愁"
+      ]
+    },
+    "28": {
+      "act_idx": 30,
+      "act_title": "森罗殿",
+      "npc_names": [
+        "幻卒"
+      ]
+    },
+    "29": {
+      "act_idx": 31,
+      "act_title": "松鹤居",
+      "npc_names": []
+    },
+    "30": {
+      "act_idx": 32,
+      "act_title": "松鹤居",
+      "npc_names": []
+    },
+    "31": {
+      "act_idx": 34,
+      "act_title": "龟仙庐",
+      "npc_names": [
+        "白鬓道长",
+        "唐老夫人"
+      ]
+    },
+    "32": {
+      "act_idx": 35,
+      "act_title": "鹿马洞",
+      "npc_names": [
+        "唐老夫人"
+      ]
+    },
+    "33": {
+      "act_idx": 36,
+      "act_title": "鹿马洞",
+      "npc_names": [
+        "祝枝山"
+      ]
+    },
+    "34": {
+      "act_idx": 37,
+      "act_title": "罗秀英家",
+      "npc_names": [
+        "罗母"
+      ]
+    },
+    "35": {
+      "act_idx": 38,
+      "act_title": "罗府厢房",
+      "npc_names": [
+        "罗母"
+      ]
+    },
+    "36": {
+      "act_idx": 39,
+      "act_title": "罗家大厅",
+      "npc_names": [
+        "罗秀英"
+      ]
+    },
+    "37": {
+      "act_idx": 40,
+      "act_title": "唐府大厅",
+      "npc_names": [
+        "姑苏雅客",
+        "书童"
+      ]
+    },
+    "38": {
+      "act_idx": 41,
+      "act_title": "寻爻居",
+      "npc_names": []
+    },
+    "39": {
+      "act_idx": 42,
+      "act_title": "无相居",
+      "npc_names": [
+        "相神莫问天"
+      ]
+    },
+    "40": {
+      "act_idx": 43,
+      "act_title": "程敏政府前",
+      "npc_names": [
+        "守卫"
+      ]
+    },
+    "41": {
+      "act_idx": 45,
+      "act_title": "文征明府",
+      "npc_names": [
+        "文征明"
+      ]
+    },
+    "42": {
+      "act_idx": 46,
+      "act_title": "妙空寺",
+      "npc_names": []
+    },
+    "43": {
+      "act_idx": 47,
+      "act_title": "唐府大厅",
+      "npc_names": []
+    },
+    "44": {
+      "act_idx": 48,
+      "act_title": "麒麟山",
+      "npc_names": []
+    },
+    "45": {
+      "act_idx": 49,
+      "act_title": "百道居",
+      "npc_names": []
+    },
+    "46": {
+      "act_idx": 50,
+      "act_title": "五音居",
+      "npc_names": [
+        "乐神太谱真"
+      ]
+    },
+    "47": {
+      "act_idx": 51,
+      "act_title": "绕梁居",
+      "npc_names": [
+        "音神绕指柔"
+      ]
+    },
+    "48": {
+      "act_idx": 52,
+      "act_title": "千谈楼",
+      "npc_names": [
+        "守怪",
+        "攻怪"
+      ]
+    },
+    "49": {
+      "act_idx": 53,
+      "act_title": "雾中洞前",
+      "npc_names": [
+        "祝枝山"
+      ]
+    },
+    "50": {
+      "act_idx": 54,
+      "act_title": "雾中洞内",
+      "npc_names": []
+    },
+    "51": {
+      "act_idx": 56,
+      "act_title": "谢天香府前",
+      "npc_names": [
+        "家丁"
+      ]
+    },
+    "52": {
+      "act_idx": 57,
+      "act_title": "谢家大厅",
+      "npc_names": [
+        "谢员外",
+        "谢天香",
+        "书童",
+        "绣娘"
+      ]
+    },
+    "53": {
+      "act_idx": 58,
+      "act_title": "唐府雅院",
+      "npc_names": [
+        "姑苏雅客",
+        "书童"
+      ]
+    },
+    "54": {
+      "act_idx": 59,
+      "act_title": "天道观",
+      "npc_names": [
+        "书童"
+      ]
+    },
+    "55": {
+      "act_idx": 60,
+      "act_title": "黑水洞",
+      "npc_names": [
+        "梦中人",
+        "唐老夫人"
+      ]
+    },
+    "56": {
+      "act_idx": 61,
+      "act_title": "仙乐居",
+      "npc_names": [
+        "耶鲁齐",
+        "祝枝山"
+      ]
+    },
+    "57": {
+      "act_idx": 62,
+      "act_title": "不夜城",
+      "npc_names": []
+    },
+    "58": {
+      "act_idx": 63,
+      "act_title": "不夜城主大厅",
+      "npc_names": [
+        "不夜城主",
+        "不夜少城主"
+      ]
+    },
+    "59": {
+      "act_idx": 64,
+      "act_title": "天道观",
+      "npc_names": [
+        "天道贯主",
+        "阴阳怪",
+        "姑苏雅客",
+        "书童"
+      ]
+    },
+    "60": {
+      "act_idx": 65,
+      "act_title": "戏凤居前",
+      "npc_names": [
+        "守卫"
+      ]
+    },
+    "61": {
+      "act_idx": 66,
+      "act_title": "戏凤居内",
+      "npc_names": []
+    },
+    "62": {
+      "act_idx": 68,
+      "act_title": "马凤鸣厢房",
+      "npc_names": [
+        "马凤鸣"
+      ]
+    },
+    "63": {
+      "act_idx": 69,
+      "act_title": "火焰山",
+      "npc_names": [
+        "赤炼子"
+      ]
+    },
+    "64": {
+      "act_idx": 70,
+      "act_title": "唐府大厅",
+      "npc_names": [
+        "唐老夫人"
+      ]
+    },
+    "65": {
+      "act_idx": 71,
+      "act_title": "聋哑学舍",
+      "npc_names": [
+        "大婶"
+      ]
+    },
+    "66": {
+      "act_idx": 72,
+      "act_title": "万兽谷",
+      "npc_names": [
+        "玄阴长老",
+        "守卫",
+        "酒家小二"
+      ]
+    },
+    "67": {
+      "act_idx": 73,
+      "act_title": "万兽谷牢房",
+      "npc_names": [
+        "哑乞儿姐",
+        "万兽教主",
+        "姑苏雅客"
+      ]
+    },
+    "68": {
+      "act_idx": 74,
+      "act_title": "十方客栈",
+      "npc_names": [
+        "醉鬼"
+      ]
+    },
+    "69": {
+      "act_idx": 75,
+      "act_title": "聋哑学舍",
+      "npc_names": [
+        "哑乞儿"
+      ]
+    },
+    "70": {
+      "act_idx": 76,
+      "act_title": "万兽谷地牢内",
+      "npc_names": [
+        "书童"
+      ]
+    },
+    "71": {
+      "act_idx": 77,
+      "act_title": "冰极峰",
+      "npc_names": [
+        "绣娘"
+      ]
+    },
+    "72": {
+      "act_idx": 79,
+      "act_title": "百花居",
+      "npc_names": []
+    },
+    "73": {
+      "act_idx": 80,
+      "act_title": "李传红闺房",
+      "npc_names": []
+    },
+    "74": {
+      "act_idx": 81,
+      "act_title": "唐府大厅",
+      "npc_names": [
+        "秋香"
+      ]
+    },
+    "75": {
+      "act_idx": 82,
+      "act_title": "百花居大厅",
+      "npc_names": [
+        "老鸨"
+      ]
+    },
+    "76": {
+      "act_idx": 83,
+      "act_title": "李传红家",
+      "npc_names": [
+        "李大娘"
+      ]
+    },
+    "77": {
+      "act_idx": 84,
+      "act_title": "紫丹居",
+      "npc_names": []
+    },
+    "78": {
+      "act_idx": 85,
+      "act_title": "澄心堂",
+      "npc_names": []
+    },
+    "79": {
+      "act_idx": 86,
+      "act_title": "紫丹居",
+      "npc_names": [
+        "丹痴杜少白"
+      ]
+    },
+    "80": {
+      "act_idx": 87,
+      "act_title": "百炼居",
+      "npc_names": [
+        "炉神铁炉真"
+      ]
+    },
+    "81": {
+      "act_idx": 88,
+      "act_title": "铁汉居",
+      "npc_names": []
+    },
+    "82": {
+      "act_idx": 90,
+      "act_title": "酒品居",
+      "npc_names": [
+        "刘延良"
+      ]
+    },
+    "83": {
+      "act_idx": 91,
+      "act_title": "千赌庄",
+      "npc_names": [
+        "赌神胜三元"
+      ]
+    },
+    "84": {
+      "act_idx": 92,
+      "act_title": "李传红老家",
+      "npc_names": []
+    },
+    "85": {
+      "act_idx": 93,
+      "act_title": "千千居",
+      "npc_names": [
+        "贾亦真",
+        "书童",
+        "绣娘"
+      ]
+    },
+    "86": {
+      "act_idx": 94,
+      "act_title": "醉我居",
+      "npc_names": []
+    },
+    "87": {
+      "act_idx": 95,
+      "act_title": "蒋月琴家",
+      "npc_names": []
+    },
+    "88": {
+      "act_idx": 96,
+      "act_title": "蒋月琴老家",
+      "npc_names": [
+        "蒋月琴",
+        "蒋老爹"
+      ]
+    },
+    "89": {
+      "act_idx": 97,
+      "act_title": "唐府大厅",
+      "npc_names": [
+        "祝枝山"
+      ]
+    },
+    "90": {
+      "act_idx": 98,
+      "act_title": "神龙居",
+      "npc_names": [
+        "神龙铁布衫"
+      ]
+    },
+    "91": {
+      "act_idx": 99,
+      "act_title": "羽蝶小栈",
+      "npc_names": [
+        "羽蝶仙姑",
+        "酒家小二",
+        "姑苏雅客",
+        "书童",
+        "绣娘"
+      ]
+    },
+    "92": {
+      "act_idx": 101,
+      "act_title": "虎婆居",
+      "npc_names": [
+        "虎婆",
+        "姑苏雅客",
+        "书童",
+        "绣娘"
+      ]
+    },
+    "93": {
+      "act_idx": 102,
+      "act_title": "画魂间",
+      "npc_names": [
+        "画中魂"
+      ]
+    },
+    "94": {
+      "act_idx": 103,
+      "act_title": "清风居",
+      "npc_names": [
+        "屁王"
+      ]
+    },
+    "95": {
+      "act_idx": 104,
+      "act_title": "求败居",
+      "npc_names": [
+        "战神",
+        "唐老夫人"
+      ]
+    },
+    "96": {
+      "act_idx": 105,
+      "act_title": "落凡居",
+      "npc_names": [
+        "神尼"
+      ]
+    },
+    "97": {
+      "act_idx": 106,
+      "act_title": "唐府大厅",
+      "npc_names": [
+        "童子"
+      ]
+    },
+    "98": {
+      "act_idx": 107,
+      "act_title": "四才亭",
+      "npc_names": [
+        "祝枝山",
+        "文征明",
+        "周文宾"
+      ]
+    },
+    "99": {
+      "act_idx": 108,
+      "act_title": "云岩寺",
+      "npc_names": [
+        "女子",
+        "老夫人"
+      ]
+    },
+    "100": {
+      "act_idx": 109,
+      "act_title": "渡口",
+      "npc_names": [
+        "船家",
+        "秋香",
+        "书童",
+        "绣娘",
+        "唐老夫人",
+        "祝枝山",
+        "秋香",
+        "张梦晋",
+        "酒家小二"
+      ]
+    },
+    "101": {
+      "act_idx": 110,
+      "act_title": "华府前",
+      "npc_names": []
+    },
+    "102": {
+      "act_idx": 112,
+      "act_title": "华家大厅",
+      "npc_names": []
+    },
+    "103": {
+      "act_idx": 113,
+      "act_title": "华家书房",
+      "npc_names": []
+    },
+    "104": {
+      "act_idx": 114,
+      "act_title": "华府书房",
+      "npc_names": []
+    },
+    "105": {
+      "act_idx": 115,
+      "act_title": "华府大厅",
+      "npc_names": []
+    },
+    "106": {
+      "act_idx": 116,
+      "act_title": "秋香闺房",
+      "npc_names": []
+    },
+    "107": {
+      "act_idx": 117,
+      "act_title": "华府大厅",
+      "npc_names": [
+        "华太师"
+      ]
+    },
+    "108": {
+      "act_idx": 118,
+      "act_title": "华府大厅",
+      "npc_names": []
+    },
+    "109": {
+      "act_idx": 119,
+      "act_title": "华府书房",
+      "npc_names": []
+    },
+    "110": {
+      "act_idx": 120,
+      "act_title": "华府大厅",
+      "npc_names": []
+    },
+    "111": {
+      "act_idx": 121,
+      "act_title": "唐府大厅",
+      "npc_names": []
+    }
+  }
+}

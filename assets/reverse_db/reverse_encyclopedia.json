@@ -284,7 +284,9 @@
       "act_title": "陆翰林府前",
       "npc_names": [
         "守卫"
-      ]
+      ],
+      "extra_act_idx": 11,
+      "extra_act_title": "陆翰林府大厅"
     },
     "11": {
       "act_idx": 12,
@@ -357,7 +359,9 @@
       "act_title": "黑店",
       "npc_names": [
         "酒乞儿"
-      ]
+      ],
+      "extra_act_idx": 22,
+      "extra_act_title": "太白居"
     },
     "21": {
       "act_idx": 23,
@@ -507,7 +511,9 @@
       "act_title": "程敏政府前",
       "npc_names": [
         "守卫"
-      ]
+      ],
+      "extra_act_idx": 44,
+      "extra_act_title": "程府大厅"
     },
     "41": {
       "act_idx": 45,
@@ -528,7 +534,10 @@
     "43": {
       "act_idx": 47,
       "act_title": "唐府大厅",
-      "npc_names": []
+      "npc_names": [
+        "九空",
+        "唐老夫人"
+      ]
     },
     "44": {
       "act_idx": 48,
@@ -579,7 +588,9 @@
     "50": {
       "act_idx": 54,
       "act_title": "雾中洞内",
-      "npc_names": []
+      "npc_names": [],
+      "extra_act_idx": 55,
+      "extra_act_title": "万贤楼"
     },
     "51": {
       "act_idx": 56,
@@ -602,6 +613,7 @@
       "act_idx": 58,
       "act_title": "唐府雅院",
       "npc_names": [
+        "谢天香",
         "书童"
       ]
     },
@@ -665,7 +677,9 @@
       "npc_names": [
         "女子",
         "马文彬"
-      ]
+      ],
+      "extra_act_idx": 67,
+      "extra_act_title": "马家大厅"
     },
     "62": {
       "act_idx": 68,
@@ -766,7 +780,8 @@
       "act_idx": 81,
       "act_title": "唐府大厅",
       "npc_names": [
-        "秋香"
+        "李传红",
+        "唐老夫人"
       ]
     },
     "75": {
@@ -817,7 +832,9 @@
       "act_title": "铁汉居",
       "npc_names": [
         "李延璧"
-      ]
+      ],
+      "extra_act_idx": 89,
+      "extra_act_title": "颜柳居"
     },
     "82": {
       "act_idx": 90,
@@ -896,7 +913,9 @@
         "酒家小二",
         "书童",
         "绣娘"
-      ]
+      ],
+      "extra_act_idx": 100,
+      "extra_act_title": "对神居"
     },
     "92": {
       "act_idx": 101,
@@ -978,7 +997,9 @@
       "npc_names": [
         "秋香",
         "华三婶"
-      ]
+      ],
+      "extra_act_idx": 111,
+      "extra_act_title": "华府管家房"
     },
     "102": {
       "act_idx": 112,

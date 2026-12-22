@@ -306,7 +306,10 @@
     "13": {
       "act_idx": 14,
       "act_title": "秋月闺房",
-      "npc_names": []
+      "npc_names": [
+        "陆昭容",
+        "奴婢"
+      ]
     },
     "14": {
       "act_idx": 15,
@@ -588,7 +591,9 @@
     "50": {
       "act_idx": 54,
       "act_title": "雾中洞内",
-      "npc_names": [],
+      "npc_names": [
+        "云中仙"
+      ],
       "extra_act_idx": 55,
       "extra_act_title": "万贤楼"
     },

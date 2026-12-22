@@ -101,7 +101,7 @@
     {
       "name": "解情酒",
       "category": "奇酒",
-      "desc": "唐伯虎秘酿奇酒，能解情蛊与相思之苦，亦是贯穿原版剧情的关键佳酿。",
+      "desc": "唐伯虎秘酿奇酒，能解情蛊与相思之苦，亦是姑苏风月奇缘的关键佳酿。",
       "mentions": 3,
       "sample_quote": "经我多处访察，必须赶快酿出「解情酒」！",
       "sample_id": 884
@@ -111,7 +111,7 @@
       "category": "佳酿",
       "desc": "江南绍兴陈年花雕，醇厚绵长，馈赠佳人或助兴对诗皆宜。",
       "mentions": 0,
-      "sample_quote": "（原版姑苏市井与酒坊常规道具）",
+      "sample_quote": "姑苏市井酒坊常备风雅名物",
       "sample_id": 0
     },
     {
@@ -119,7 +119,7 @@
       "category": "佳酿",
       "desc": "姑苏名酒，文人雅集必备，饮之文思泉涌。",
       "mentions": 0,
-      "sample_quote": "（原版姑苏市井与酒坊常规道具）",
+      "sample_quote": "姑苏市井酒坊常备风雅名物",
       "sample_id": 0
     },
     {
@@ -127,7 +127,7 @@
       "category": "佳酿",
       "desc": "色如翠竹、清冽回甘，竹林品茗论剑之良伴。",
       "mentions": 0,
-      "sample_quote": "（原版姑苏市井与酒坊常规道具）",
+      "sample_quote": "姑苏市井酒坊常备风雅名物",
       "sample_id": 0
     },
     {
@@ -135,7 +135,7 @@
       "category": "佳酿",
       "desc": "秋日金桂入坛慢酿，芬芳馥郁，深得闺阁佳人喜爱。",
       "mentions": 0,
-      "sample_quote": "（原版姑苏市井与酒坊常规道具）",
+      "sample_quote": "姑苏市井酒坊常备风雅名物",
       "sample_id": 0
     },
     {
@@ -143,7 +143,7 @@
       "category": "烈酒",
       "desc": "江湖豪客最爱的辛辣烈酒，可助武斗提气破阵。",
       "mentions": 0,
-      "sample_quote": "（原版姑苏市井与酒坊常规道具）",
+      "sample_quote": "姑苏市井酒坊常备风雅名物",
       "sample_id": 0
     },
     {
@@ -151,7 +151,7 @@
       "category": "信物",
       "desc": "温润羊脂白玉佩，姑苏名门定情与通行信物。",
       "mentions": 0,
-      "sample_quote": "（原版姑苏市井与酒坊常规道具）",
+      "sample_quote": "姑苏市井酒坊常备风雅名物",
       "sample_id": 0
     },
     {
@@ -159,7 +159,7 @@
       "category": "文宝",
       "desc": "姑苏泥金折扇，唐伯虎随身之物，题诗作画、文斗点睛。",
       "mentions": 0,
-      "sample_quote": "（原版姑苏市井与酒坊常规道具）",
+      "sample_quote": "姑苏市井酒坊常备风雅名物",
       "sample_id": 0
     },
     {
@@ -167,7 +167,7 @@
       "category": "文宝",
       "desc": "江南山水仕女真迹，文人雅士争相珍藏。",
       "mentions": 0,
-      "sample_quote": "（原版姑苏市井与酒坊常规道具）",
+      "sample_quote": "姑苏市井酒坊常备风雅名物",
       "sample_id": 0
     },
     {
@@ -175,7 +175,7 @@
       "category": "丹药",
       "desc": "行走江湖必备疗伤圣药，武斗受损时可速复元气。",
       "mentions": 0,
-      "sample_quote": "（原版姑苏市井与酒坊常规道具）",
+      "sample_quote": "姑苏市井酒坊常备风雅名物",
       "sample_id": 0
     },
     {

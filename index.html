@@ -42,17 +42,45 @@
         overscroll-behavior: none;
       }
       #app {
-        width: 100dvw;
-        height: 100dvh;
-        width: 100vw;
-        height: 100vh;
-        height: 100dvh;
+        position: fixed;
+        inset: 0;
+        width: 100%;
+        height: 100%;
         overflow: hidden;
-        background: url('./assets/hd/loading_bg.jpg') center center / cover no-repeat #090806;
+        background: #090806;
+      }
+      html:fullscreen, body:fullscreen, #app:fullscreen,
+      html:-webkit-full-screen, body:-webkit-full-screen, #app:-webkit-full-screen {
+        width: 100% !important;
+        height: 100% !important;
+        background: #090806 !important;
       }
       canvas {
         display: block;
-        box-shadow: 0 24px 80px rgba(0, 0, 0, 0.85);
+      }
+
+      /* Subtle toast when OS rotation lock blocks programmatic landscape lock */
+      #orientation-toast {
+        position: fixed;
+        top: max(18px, env(safe-area-inset-top));
+        left: 50%;
+        transform: translateX(-50%) translateY(-12px);
+        z-index: 10001;
+        padding: 8px 16px;
+        border-radius: 20px;
+        background: rgba(15, 13, 11, 0.92);
+        border: 1px solid rgba(242, 223, 192, 0.35);
+        color: #f3ead8;
+        font-size: 12px;
+        letter-spacing: 0.5px;
+        white-space: nowrap;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.25s ease, transform 0.25s ease;
+      }
+      #orientation-toast.show {
+        opacity: 1;
+        transform: translateX(-50%) translateY(0);
       }
 
       /* Mobile Portrait -> Landscape Ming Scroll Prompt */
@@ -139,41 +167,41 @@
       /* Subtle bottom-center PWA Install & Fullscreen Landscape Pill */
       #pwa-bar {
         position: fixed;
-        bottom: max(8px, env(safe-area-inset-bottom));
+        bottom: max(10px, env(safe-area-inset-bottom));
         left: 50%;
         transform: translateX(-50%);
         z-index: 9000;
         display: none;
         align-items: center;
-        gap: 8px;
-        padding: 4px 8px;
-        border-radius: 4px;
-        background: rgba(17, 13, 10, 0.78);
-        border: 1px solid rgba(216, 177, 106, 0.55);
-        backdrop-filter: blur(4px);
+        gap: 6px;
+        padding: 4px 10px;
+        border-radius: 20px;
+        background: rgba(12, 11, 10, 0.72);
+        border: 1px solid rgba(242, 223, 192, 0.22);
+        backdrop-filter: blur(8px);
       }
       #pwa-bar.show { display: flex; }
       .pwa-pill {
-        border: 1px solid rgba(232, 196, 122, 0.65);
-        background: rgba(92, 31, 25, 0.85);
-        color: #fff2d4;
+        border: 1px solid rgba(242, 223, 192, 0.38);
+        background: rgba(245, 235, 216, 0.12);
+        color: #f5ebd8;
         font-family: "Noto Serif SC", serif;
         font-size: 12px;
-        padding: 4px 10px;
-        border-radius: 3px;
+        padding: 4px 12px;
+        border-radius: 14px;
         cursor: pointer;
         white-space: nowrap;
       }
       .pwa-pill.ghost {
-        background: rgba(28, 22, 17, 0.85);
-        color: #e6d4b3;
-        border-color: rgba(184, 146, 80, 0.5);
+        background: transparent;
+        color: #e6d8be;
+        border-color: rgba(242, 223, 192, 0.28);
       }
       .pwa-close {
         background: none;
         border: none;
-        color: #a89678;
-        font-size: 14px;
+        color: #9e9384;
+        font-size: 15px;
         padding: 0 4px;
         cursor: pointer;
       }
@@ -191,10 +219,11 @@
       }
       #ios-install-modal.show { display: flex; }
     </style>
-    <script type="module" crossorigin src="./assets/index-DeGdNvVr.js"></script>
+    <script type="module" crossorigin src="./assets/index-DVo_Uoep.js"></script>
   </head>
   <body>
     <div id="app"></div>
+    <div id="orientation-toast" role="status" aria-live="polite"></div>
 
     <!-- Mobile Portrait Rotation Guard -->
     <div id="rotate-overlay" role="dialog" aria-label="横屏游玩提示">
